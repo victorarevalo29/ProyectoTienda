@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\ProyectoTienda\bin\ProyectoTienda.dll.config
+C:\Users\Lenovo\source\repos\ProyectoTienda\bin\ProyectoTienda.dll
+C:\Users\Lenovo\source\repos\ProyectoTienda\bin\ProyectoTienda.pdb
+C:\Users\Lenovo\source\repos\ProyectoTienda\obj\Debug\ProyectoTienda.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\ProyectoTienda\obj\Debug\ProyectoTienda.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\ProyectoTienda\obj\Debug\ProyectoTienda.dll
+C:\Users\Lenovo\source\repos\ProyectoTienda\obj\Debug\ProyectoTienda.pdb
